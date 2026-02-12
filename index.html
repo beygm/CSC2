@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para una amiga increíble 🧡</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- MÚSICA -->
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- AVIÓN -->
+<div class="plane">✈️</div>
+
+<!-- SOBRE -->
+<div class="envelope" onclick="openLetter()">
+    <div class="flap"></div>
+
+    <div class="letter">
+        <h3>🧡 Para ti</h3>
+        <div id="text"></div>
+        <button onclick="showSurprise(event)">🌍 Sorpresa</button>
+    </div>
+</div>
+
+<!-- LIBROS -->
+<div class="book book1">📘</div>
+<div class="book book2">📕</div>
+
+<!-- MENSAJE FINAL -->
+<div class="final" id="final">
+    <div class="final-content">
+        <p class="line" id="l1"></p>
+<p class="line" id="l2"></p>
+<p class="line" id="l3"></p>
+
+<p class="benedetti hidden" id="benedetti"></p>
+
+<p class="close hidden" id="close-msg"></p>
+    </div>
+</div>
+<!-- MAPA DEL MUNDO -->
+<div class="world">
+    🌍
+</div>
+
+<!-- CONTADOR DE AMISTAD -->
+<div class="timer-box">
+    <h4>🧡 Timer of our friendship</h4>
+    <div id="timer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
